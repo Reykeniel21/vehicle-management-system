@@ -1,0 +1,14 @@
+C:\Users\21rey\OneDrive\Desktop\UNIVERSIDAD\Semestre Enero2026\Proyecto OOP\PROYECTO\obj\Debug\net8.0\PROYECTO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\21rey\OneDrive\Desktop\UNIVERSIDAD\Semestre Enero2026\Proyecto OOP\PROYECTO\obj\Debug\net8.0\PROYECTO.AssemblyInfoInputs.cache
+C:\Users\21rey\OneDrive\Desktop\UNIVERSIDAD\Semestre Enero2026\Proyecto OOP\PROYECTO\obj\Debug\net8.0\PROYECTO.AssemblyInfo.cs
+C:\Users\21rey\OneDrive\Desktop\UNIVERSIDAD\Semestre Enero2026\Proyecto OOP\PROYECTO\obj\Debug\net8.0\PROYECTO.csproj.CoreCompileInputs.cache
+C:\Users\21rey\OneDrive\Desktop\UNIVERSIDAD\Semestre Enero2026\Proyecto OOP\PROYECTO\bin\Debug\net8.0\PROYECTO.exe
+C:\Users\21rey\OneDrive\Desktop\UNIVERSIDAD\Semestre Enero2026\Proyecto OOP\PROYECTO\bin\Debug\net8.0\PROYECTO.deps.json
+C:\Users\21rey\OneDrive\Desktop\UNIVERSIDAD\Semestre Enero2026\Proyecto OOP\PROYECTO\bin\Debug\net8.0\PROYECTO.runtimeconfig.json
+C:\Users\21rey\OneDrive\Desktop\UNIVERSIDAD\Semestre Enero2026\Proyecto OOP\PROYECTO\bin\Debug\net8.0\PROYECTO.dll
+C:\Users\21rey\OneDrive\Desktop\UNIVERSIDAD\Semestre Enero2026\Proyecto OOP\PROYECTO\bin\Debug\net8.0\PROYECTO.pdb
+C:\Users\21rey\OneDrive\Desktop\UNIVERSIDAD\Semestre Enero2026\Proyecto OOP\PROYECTO\obj\Debug\net8.0\PROYECTO.dll
+C:\Users\21rey\OneDrive\Desktop\UNIVERSIDAD\Semestre Enero2026\Proyecto OOP\PROYECTO\obj\Debug\net8.0\refint\PROYECTO.dll
+C:\Users\21rey\OneDrive\Desktop\UNIVERSIDAD\Semestre Enero2026\Proyecto OOP\PROYECTO\obj\Debug\net8.0\PROYECTO.pdb
+C:\Users\21rey\OneDrive\Desktop\UNIVERSIDAD\Semestre Enero2026\Proyecto OOP\PROYECTO\obj\Debug\net8.0\PROYECTO.genruntimeconfig.cache
+C:\Users\21rey\OneDrive\Desktop\UNIVERSIDAD\Semestre Enero2026\Proyecto OOP\PROYECTO\obj\Debug\net8.0\ref\PROYECTO.dll
