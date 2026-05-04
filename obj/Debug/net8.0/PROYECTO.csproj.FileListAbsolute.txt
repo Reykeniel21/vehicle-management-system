@@ -12,3 +12,4 @@ C:\Users\21rey\OneDrive\Desktop\UNIVERSIDAD\Semestre Enero2026\Proyecto OOP\PROY
 C:\Users\21rey\OneDrive\Desktop\UNIVERSIDAD\Semestre Enero2026\Proyecto OOP\PROYECTO\obj\Debug\net8.0\PROYECTO.pdb
 C:\Users\21rey\OneDrive\Desktop\UNIVERSIDAD\Semestre Enero2026\Proyecto OOP\PROYECTO\obj\Debug\net8.0\PROYECTO.genruntimeconfig.cache
 C:\Users\21rey\OneDrive\Desktop\UNIVERSIDAD\Semestre Enero2026\Proyecto OOP\PROYECTO\obj\Debug\net8.0\ref\PROYECTO.dll
+C:\Users\21rey\OneDrive\Desktop\UNIVERSIDAD\Semestre Enero2026\Proyecto OOP\PROYECTO\obj\Debug\net8.0\PROYECTO.sourcelink.json
